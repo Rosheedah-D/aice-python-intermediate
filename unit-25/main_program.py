@@ -1,19 +1,19 @@
-PASS_MARK = 50
 
+# Import the my_utils module
+import my_utils
 
-def add_scores(scores):
-    """Return the total of a list of scores."""
-    return sum(scores)
+# Use the constant
+print("Course:", my_utils.COURSE_NAME)
 
+# Use the first function
+greeting = my_utils.greet("Rosheedah")
+print(greeting)
 
-def calculate_average(scores):
-    """Return the average of a list of scores."""
-    if not scores:
-        return 0
-    return add_scores(scores) / len(scores)
+# Use the second function
+sum_result = my_utils.add_numbers(15, 25)
+print("Sum:", sum_result)
 
-
-def check_result(score):
-    """Return 'Pass' or 'Fail' based on the pass mark."""
-    return "Pass" if score >= PASS_MARK else "Fail"
+# Use the third function
+average = my_utils.calculate_average([70, 80, 90, 100])
+print("Average score:", average)
 
