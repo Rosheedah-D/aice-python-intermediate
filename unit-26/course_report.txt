@@ -1,0 +1,9 @@
+COURSE REPORT
+==============================
+01. Python Programming
+02. Pharmacology
+03. Pharmaceutical Chemistry
+04. Pharmaceutics
+05. Pharmacognosy
+==============================
+Total courses: 5
