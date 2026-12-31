@@ -14,3 +14,4 @@ weights_lb = [round(kg * 2.20462, 2) for kg in weights_kg]
 print("Cleaned names:", clean_names)
 print("Weights in kg:", weights_kg)
 print("Weights in lb:", weights_lb)
+
